@@ -10,8 +10,8 @@
 * Jujutsu Kaisen
 * Jujutsu Kaisen 2
 * Jujutsu Kaisen 3
+* One Punch Man
 * One Punch Man: Wanpanman
-* One-Punch Man
 * Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su
 * Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 2
 * Tensei Shitara Slime Datta Ken
@@ -22,10 +22,11 @@
 * The Eminence in Shadow 2
 * The Wrong Way to Use Healing Magic
 
-## Cartoon
+## Animated Series
 * Avatar: The Last Airbender
 
-## Series
+## Serial
 
-## Film
+## Movies
 
+## Animated Movies
