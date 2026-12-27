@@ -14,6 +14,8 @@
 * One Punch Man: Wanpanman
 * Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su
 * Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 2
+* Solo Leveling
+* Solo Leveling Arise from the Shadow
 * Tensei Shitara Slime Datta Ken
 * Tensei Shitara Slime Datta Ken 2
 * Tensei Shitara Slime Datta Ken 3
