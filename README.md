@@ -10,8 +10,11 @@
 * Jujutsu Kaisen
 * Jujutsu Kaisen 2
 * Jujutsu Kaisen 3
-* One Punch Man
+* Mob Psycho 100
+* Mob Psycho 100 2
+* Mob Psycho 100 III
 * One Punch Man: Wanpanman
+* One-Punch Man
 * Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su
 * Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 2
 * Solo Leveling
