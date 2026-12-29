@@ -1,30 +1,33 @@
 # **Available Titles**
 ## Anime
 * Campfire Cooking in Another World with My Absurd Skill
-* Campfire Cooking in Another World with My Absurd Skill 2
+* Campfire Cooking in Another World with My Absurd Skill II
 * Chainsaw Man
 * Frieren Beyond Journey's End
-* Frieren Beyond Journey's End 2
+* Frieren Beyond Journey's End II
 * Goblin Slayer
 * Goblin Slayer II
 * Jujutsu Kaisen
-* Jujutsu Kaisen 2
-* Jujutsu Kaisen 3
+* Jujutsu Kaisen II
+* Jujutsu Kaisen III
 * Mob Psycho 100
-* Mob Psycho 100 2
+* Mob Psycho 100 II
 * Mob Psycho 100 III
+* Nanatsu no Taizai The Seven Deadly Sins I
 * One Punch Man: Wanpanman
 * One-Punch Man
+* Parasyte: The Maxim
 * Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su
-* Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 2
+* Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su II
 * Solo Leveling
 * Solo Leveling Arise from the Shadow
 * Tensei Shitara Slime Datta Ken
-* Tensei Shitara Slime Datta Ken 2
-* Tensei Shitara Slime Datta Ken 3
-* Tensei Shitara Slime Datta Ken 4
+* Tensei Shitara Slime Datta Ken II
+* Tensei Shitara Slime Datta Ken III
+* Tensei Shitara Slime Datta Ken IV
 * The Eminence in Shadow
-* The Eminence in Shadow 2
+* The Eminence in Shadow II
+* The Fable
 * The Wrong Way to Use Healing Magic
 
 ## Animated Series
